@@ -15,33 +15,33 @@ DefuzzMethod='centroid'
 Name='CO2'
 Range=[0 2000]
 NumMFs=3
-MF1='Low':'trimf',[0 0 800]
-MF2='Medium':'trimf',[600 1000 1400]
-MF3='High':'trimf',[1200 2000 2000]
+MF1='Low':'trapmf',[400 400 600 800]
+MF2='Medium':'trimf',[700 1100 1500]
+MF3='High':'trapmf',[1400 1600 2000 2000]
 
 [Input2]
 Name='Temperature'
 Range=[18 35]
 NumMFs=3
-MF1='Cold':'trimf',[18 18 22]
-MF2='Comfortable':'trimf',[21 25 27]
-MF3='Hot':'trimf',[26 35 35]
+MF1='Cold':'trapmf',[18 18 20 22]
+MF2='Comfortable':'trimf',[21 25 29]
+MF3='Hot':'trapmf',[28 30 35 35]
 
 [Input3]
 Name='Humidity'
 Range=[20 80]
 NumMFs=3
-MF1='Dry':'trimf',[20 20 40]
+MF1='Dry':'trapmf',[20 20 30 40]
 MF2='Normal':'trimf',[35 50 65]
-MF3='Humid':'trimf',[60 80 80]
+MF3='Humid':'trapmf',[55 65 80 80]
 
 [Input4]
 Name='Occupancy'
 Range=[0 10]
 NumMFs=3
-MF1='Low':'trimf',[0 0 3]
-MF2='Medium':'trimf',[2 5 8]
-MF3='High':'trimf',[7 10 10]
+MF1='Low':'trapmf',[0 0 2 4]
+MF2='Medium':'trimf',[3 5 7]
+MF3='High':'trapmf',[6 8 10 10]
 
 [Output1]
 Name='FanSpeed'
